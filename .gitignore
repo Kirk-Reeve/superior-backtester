@@ -1,0 +1,6 @@
+.env
+*.bin
+*.exe
+*.log
+/target
+/data/cache/
